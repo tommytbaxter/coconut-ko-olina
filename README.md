@@ -45,7 +45,7 @@ Ask for specific edits, for example: “Use the lanai as the opening image,” �
 
 Confirm facts, furnishings, sleeping arrangements, approved minimum stay, pricing, taxes/fees, utility allowance, parking, amenity access, current manager contacts and the maintained availability source. No starting rate is published in this draft. No guest reviews or availability dates are invented.
 
-The banner, `noindex,nofollow` meta tag, and blocking `robots.txt` are intentional during review. Remove these deliberately when the final site is approved. Add approved metadata, social preview, canonical URL and appropriate structured data; choose consent/analytics settings and define manager inquiry tracking. There is no analytics code or tracking identifier installed yet.
+Launched Dec 29, 2026: the draft banner and search-engine blocking were removed at the owner's request. Add approved metadata, social preview, canonical URL and appropriate structured data; choose consent/analytics settings and define manager inquiry tracking. There is no analytics code or tracking identifier installed yet.
 
 Preserve existing page paths or prepare redirects supported by the final host. GitHub Pages does not offer arbitrary server-side redirect rules; old .html paths can be preserved as actual pages. Decide this before domain cutover.
 
@@ -55,4 +55,4 @@ The supplied reference photos are current web copies, not necessarily original c
 
 Published design preview on GitHub Pages from the main branch and repository root. The source and optimized photographs are committed to tommytbaxter/coconut-ko-olina. The existing coconutkoolina.com website and domain settings remain separate.
 
-For future revisions, edit the source files and commit to main. GitHub Pages rebuilds the preview automatically. Keep the draft banner and noindex settings until final launch is approved.
+For future revisions, edit the source files and commit to main. GitHub Pages rebuilds the preview automatically. The site is live and visible to search engines.
